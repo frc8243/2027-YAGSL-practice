@@ -1,0 +1,29 @@
+{
+  "$schema": "https://config.yagsl.com/schemas/module.json",
+  "drive": {
+    "type": "sparkflex_vortex",
+    "id": 31,
+    "canbus": ""
+  },
+  "angle": {
+    "type": "sparkmax_neo550",
+    "id": 32,
+    "canbus": ""
+  },
+  "inverted": {
+    "drive": false,
+    "angle": false
+  },
+  "absoluteEncoder": {
+    "type": "revthroughbore_attached",
+    "id": 0,
+    "channel": 0,
+    "canbus": ""
+  },
+  "absoluteEncoderOffset": 90,
+  "absoluteEncoderInverted": true,
+  "location": {
+    "front": -13,
+    "left": -13
+  }
+}
