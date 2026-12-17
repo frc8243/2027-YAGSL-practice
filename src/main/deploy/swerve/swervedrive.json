@@ -2,7 +2,7 @@
   "$schema": "https://config.yagsl.com/schemas/swervedrive.json",
   "gyro": {
     "type": "pigeon2_can",
-    "id": 2,
+    "id": 3,
     "canbus": ""
   },
   "gyroAxis": "yaw",

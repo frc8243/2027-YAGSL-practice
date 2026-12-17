@@ -20,10 +20,10 @@
     "channel": 0,
     "canbus": ""
   },
-  "absoluteEncoderOffset": 0,
+  "absoluteEncoderOffset": 0.946,
   "absoluteEncoderInverted": true,
   "location": {
-    "front": 13,
-    "left": -20
+    "front": 11.25,
+    "left": -11.25
   }
 }
